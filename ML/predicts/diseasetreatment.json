@@ -1,0 +1,483 @@
+{
+  "Tomato Tomato Yellow Leaf Curl Virus": {
+    "pathogen": "Tomato yellow leaf curl virus (TYLCV), transmitted by whiteflies",
+    "symptoms": [
+      "Upward curling of leaves",
+      "Yellowing and chlorosis between veins",
+      "Stunted plant growth with reduced fruit set",
+      "Plants may appear bushy due to shortened internodes"
+    ],
+    "treatments": [],
+    "organic_alternatives": [
+      {
+        "name": "Neem oil (2–3%)",
+        "dosage": "30 ml per liter of water",
+        "application": "Spray on the underside of leaves to reduce whitefly populations"
+      }
+    ],
+    "prevention": [
+      "Use resistant tomato varieties",
+      "Control whiteflies with sticky traps or insect-proof nets",
+      "Remove and destroy infected plants",
+      "Rotate crops with non-solanaceous plants"
+    ],
+    "safety_tips": [
+      "Use gloves and mask while spraying neem oil",
+      "Ensure good ventilation when applying oils or insecticides"
+    ]
+  },
+
+  "Tomato Tomato mosaic virus": {
+    "pathogen": "Tomato mosaic virus (ToMV)",
+    "symptoms": [
+      "Mosaic pattern of light and dark green on leaves",
+      "Distorted or fern-like leaves",
+      "Reduced fruit size and uneven ripening",
+      "Occasional brown streaks on stems"
+    ],
+    "treatments": [],
+    "organic_alternatives": [
+      {
+        "name": "Milk spray (10% solution)",
+        "dosage": "100 ml milk in 1 liter of water",
+        "application": "Spray weekly to reduce viral spread"
+      }
+    ],
+    "prevention": [
+      "Use virus-free seeds and resistant varieties",
+      "Disinfect tools regularly",
+      "Avoid handling plants after smoking (virus can spread from tobacco products)"
+    ],
+    "safety_tips": [
+      "Wash hands thoroughly before and after handling plants",
+      "Dispose of infected plants carefully to avoid spread"
+    ]
+  },
+
+  "Tomato Target Spot": {
+    "pathogen": "Corynespora cassiicola",
+    "symptoms": [
+      "Small brown spots with concentric rings on leaves",
+      "Spots enlarge, leading to leaf blight and defoliation",
+      "Fruit may develop dark sunken lesions"
+    ],
+    "treatments": [
+      {
+        "name": "Chlorothalonil",
+        "brand_examples": ["Bravo", "Daconil"],
+        "formulation": "75% WP",
+        "dosage": "2 g per liter of water",
+        "application": "Spray at first appearance of symptoms",
+        "frequency": "Every 7–10 days",
+        "pre_hvest_interval": "7 days"
+      }
+    ],
+    "organic_alternatives": [
+      {
+        "name": "Copper oxychloride",
+        "dosage": "3 g per liter of water",
+        "application": "Spray weekly during humid conditions"
+      }
+    ],
+    "prevention": [
+      "Avoid overhead irrigation",
+      "Ensure good spacing for airflow",
+      "Rotate with non-host crops"
+    ],
+    "safety_tips": [
+      "Wear gloves and goggles when handling fungicides",
+      "Do not spray during windy conditions"
+    ]
+  },
+
+  "Tomato Spider mites Two spotted spider mite": {
+    "pathogen": "Tetranychus urticae (arthropod pest, not pathogen)",
+    "symptoms": [
+      "Fine stippling and yellowing of leaves",
+      "Webbing on undersides of leaves",
+      "Leaves may curl, dry, and drop under severe infestation"
+    ],
+    "treatments": [
+      {
+        "name": "Abamectin",
+        "brand_examples": ["Vertimec", "Agri-Mek"],
+        "formulation": "1.9% EC",
+        "dosage": "0.5 ml per liter of water",
+        "application": "Spray on undersides of leaves",
+        "frequency": "Repeat in 7 days if needed",
+        "pre_hvest_interval": "7 days"
+      }
+    ],
+    "organic_alternatives": [
+      {
+        "name": "Neem oil (3%)",
+        "dosage": "30 ml per liter",
+        "application": "Spray thoroughly on affected areas"
+      }
+    ],
+    "prevention": [
+      "Encourage natural predators (lady beetles, predatory mites)",
+      "Avoid excessive nitrogen fertilization",
+      "Keep weeds under control"
+    ],
+    "safety_tips": [
+      "Do not mix neem oil with sulfur sprays",
+      "Wear protective eyewear while spraying oils or miticides"
+    ]
+  },
+
+  "Tomato Septoria leaf spot": {
+    "pathogen": "Septoria lycopersici",
+    "symptoms": [
+      "Small, circular spots with dark margins and gray centers",
+      "Spots appear on lower leaves first",
+      "Severe infections lead to premature leaf drop"
+    ],
+    "treatments": [
+      {
+        "name": "Mancozeb",
+        "brand_examples": ["Dithane", "Manzate"],
+        "formulation": "75% WP",
+        "dosage": "2 g per liter of water",
+        "application": "Apply when symptoms first appear",
+        "frequency": "Every 7–10 days",
+        "pre_hvest_interval": "5 days"
+      }
+    ],
+    "organic_alternatives": [
+      {
+        "name": "Baking soda spray",
+        "dosage": "5 g baking soda + 2 ml vegetable oil in 1 liter water",
+        "application": "Spray weekly as preventive measure"
+      }
+    ],
+    "prevention": [
+      "Remove lower infected leaves",
+      "Stake plants to improve airflow",
+      "Rotate crops every 2–3 years"
+    ],
+    "safety_tips": [
+      "Avoid skin contact with fungicides",
+      "Wash sprayer equipment after use"
+    ]
+  },
+
+  "Tomato Leaf Mold": {
+    "pathogen": "Passalora fulva (Fulvia fulva)",
+    "symptoms": [
+      "Yellow spots on upper leaf surfaces",
+      "Olive-green or purple fuzzy mold on undersides",
+      "Severe infections cause leaves to curl, dry, and drop"
+    ],
+    "treatments": [
+      {
+        "name": "Copper hydroxide",
+        "brand_examples": ["Kocide", "Champ"],
+        "formulation": "77% WP",
+        "dosage": "2 g per liter water",
+        "application": "Spray at first symptoms",
+        "frequency": "Every 7 days if humid",
+        "pre_hvest_interval": "1 day"
+      }
+    ],
+    "organic_alternatives": [
+      {
+        "name": "Sulfur dust",
+        "dosage": "Apply thin dusting on leaves",
+        "application": "Use during dry weather to reduce mold"
+      }
+    ],
+    "prevention": [
+      "Ensure greenhouse ventilation",
+      "Avoid overhead irrigation",
+      "Grow resistant varieties"
+    ],
+    "safety_tips": [
+      "Do not apply sulfur in temperatures above 30°C",
+      "Wear mask to avoid inhaling copper dust"
+    ]
+  },
+
+  "Tomato Late blight": {
+    "pathogen": "Phytophthora infestans",
+    "symptoms": [
+      "Water-soaked dark lesions on leaves",
+      "White fungal growth on undersides of leaves in humid conditions",
+      "Fruit develops brown, firm, greasy lesions",
+      "Stems can also be infected, leading to plant death"
+    ],
+    "treatments": [
+      {
+        "name": "Metalaxyl + Mancozeb",
+        "brand_examples": ["Ridomil Gold MZ"],
+        "formulation": "68% WP",
+        "dosage": "2.5 g per liter water",
+        "application": "Spray at early detection",
+        "frequency": "Every 7–10 days",
+        "pre_hvest_interval": "7 days"
+      }
+    ],
+    "organic_alternatives": [
+      {
+        "name": "Potassium bicarbonate",
+        "dosage": "5 g per liter water",
+        "application": "Spray weekly as preventive treatment"
+      }
+    ],
+    "prevention": [
+      "Plant resistant tomato varieties",
+      "Remove infected plant debris",
+      "Avoid overhead irrigation",
+      "Rotate with cereals or legumes"
+    ],
+    "safety_tips": [
+      "Wear waterproof gloves when mixing fungicides",
+      "Do not spray if rain is expected within 4 hours"
+    ]
+  },
+
+  "Tomato healthy": {
+    "pathogen": "None",
+    "symptoms": [
+      "Green, vibrant leaves",
+      "Strong stems and normal flowering",
+      "No visible lesions, spots, or pests"
+    ],
+    "treatments": [],
+    "organic_alternatives": [],
+    "prevention": [
+      "Maintain balanced fertilization",
+      "Provide adequate irrigation",
+      "Use crop rotation and resistant varieties",
+      "Scout regularly for early pest/disease detection"
+    ],
+    "safety_tips": [
+      "Practice safe pesticide handling only if needed",
+      "Harvest fruits with clean tools and hands"
+    ]
+  },
+
+  "Tomato Early blight": {
+    "pathogen": "Alternaria solani",
+    "symptoms": [
+      "Concentric brown rings on older leaves",
+      "Yellowing around lesions",
+      "Premature leaf drop reduces yield",
+      "Dark sunken lesions on fruit near stem end"
+    ],
+    "treatments": [
+      {
+        "name": "Azoxystrobin",
+        "brand_examples": ["Amistar", "Quadris"],
+        "formulation": "23% SC",
+        "dosage": "1 ml per liter water",
+        "application": "Spray at early symptom detection",
+        "frequency": "Every 7 days",
+        "pre_hvest_interval": "7 days"
+      }
+    ],
+    "organic_alternatives": [
+      {
+        "name": "Compost tea",
+        "dosage": "Spray diluted solution (1:10)",
+        "application": "Apply weekly to strengthen plant defenses"
+      }
+    ],
+    "prevention": [
+      "Use resistant varieties",
+      "Remove lower leaves touching soil",
+      "Mulch to prevent soil splash",
+      "Rotate crops for 2–3 years"
+    ],
+    "safety_tips": [
+      "Avoid skin exposure to fungicides",
+      "Do not apply more than recommended dosage"
+    ]
+  },
+
+  "Tomato Bacterial spot": {
+    "pathogen": "Xanthomonas campestris pv. vesicatoria",
+    "symptoms": [
+      "Small, water-soaked spots on leaves",
+      "Lesions enlarge and become brown with yellow halo",
+      "Fruit shows raised, rough, scabby spots"
+    ],
+    "treatments": [
+      {
+        "name": "Copper hydroxide",
+        "brand_examples": ["Kocide", "Nordox"],
+        "formulation": "77% WP",
+        "dosage": "2 g per liter water",
+        "application": "Spray every 7 days during wet season",
+        "frequency": "Weekly or after rain",
+        "pre_hvest_interval": "1 day"
+      }
+    ],
+    "organic_alternatives": [
+      {
+        "name": "Garlic extract spray",
+        "dosage": "50 g crushed garlic in 1 liter water",
+        "application": "Spray biweekly as preventive"
+      }
+    ],
+    "prevention": [
+      "Use certified disease-free seeds",
+      "Avoid overhead watering",
+      "Sanitize tools and equipment",
+      "Rotate crops with cereals"
+    ],
+    "safety_tips": [
+      "Copper products can accumulate in soil — use sparingly",
+      "Wear gloves while handling sprays"
+    ]
+  },
+
+  "Potato Late blight": {
+    "pathogen": "Phytophthora infestans",
+    "symptoms": [
+      "Dark, water-soaked spots on leaves and stems",
+      "White fungal growth under humid conditions",
+      "Tubers develop brown, granular rot"
+    ],
+    "treatments": [
+      {
+        "name": "Metalaxyl + Mancozeb",
+        "brand_examples": ["Ridomil Gold MZ"],
+        "formulation": "68% WP",
+        "dosage": "2.5 g per liter water",
+        "application": "Spray at first detection",
+        "frequency": "Every 7–10 days",
+        "pre_hvest_interval": "7 days"
+      }
+    ],
+    "organic_alternatives": [
+      {
+        "name": "Copper oxychloride",
+        "dosage": "3 g per liter water",
+        "application": "Spray weekly in wet weather"
+      }
+    ],
+    "prevention": [
+      "Plant resistant potato varieties",
+      "Destroy volunteer plants and infected debris",
+      "Use certified disease-free tubers"
+    ],
+    "safety_tips": [
+      "Wear long sleeves and gloves when spraying fungicides",
+      "Do not re-enter treated fields until sprays dry"
+    ]
+  },
+
+  "Potato healthy": {
+    "pathogen": "None",
+    "symptoms": [
+      "Uniform green foliage",
+      "Strong stems and normal tuber development",
+      "No lesions, mold, or wilting"
+    ],
+    "treatments": [],
+    "organic_alternatives": [],
+    "prevention": [
+      "Use certified seed potatoes",
+      "Maintain balanced fertilization",
+      "Regular scouting for early detection of pests/diseases"
+    ],
+    "safety_tips": [
+      "Handle chemicals carefully only when necessary",
+      "Wash hands after field work"
+    ]
+  },
+
+  "Potato Early blight": {
+    "pathogen": "Alternaria solani",
+    "symptoms": [
+      "Concentric dark spots on older leaves",
+      "Leaves yellow and drop prematurely",
+      "Tubers may show dry, dark, sunken lesions"
+    ],
+    "treatments": [
+      {
+        "name": "Chlorothalonil",
+        "brand_examples": ["Bravo", "Daconil"],
+        "formulation": "75% WP",
+        "dosage": "2 g per liter water",
+        "application": "Spray at early detection",
+        "frequency": "Every 7–10 days",
+        "pre_hvest_interval": "7 days"
+      }
+    ],
+    "organic_alternatives": [
+      {
+        "name": "Neem oil (2–3%)",
+        "dosage": "20–30 ml per liter water",
+        "application": "Apply weekly as preventive"
+      }
+    ],
+    "prevention": [
+      "Practice crop rotation",
+      "Use resistant potato varieties",
+      "Remove infected foliage at season end"
+    ],
+    "safety_tips": [
+      "Avoid inhaling fungicide dusts",
+      "Do not spray during strong winds"
+    ]
+  },
+
+  "Pepper bell healthy": {
+    "pathogen": "None",
+    "symptoms": [
+      "Glossy green leaves",
+      "Strong branching and fruiting",
+      "No lesions, spots, or discoloration"
+    ],
+    "treatments": [],
+    "organic_alternatives": [],
+    "prevention": [
+      "Plant in well-drained soil",
+      "Maintain balanced fertilization",
+      "Scout regularly for pests and diseases"
+    ],
+    "safety_tips": [
+      "Harvest peppers with sanitized tools",
+      "Wash hands after handling plants"
+    ]
+  },
+
+  "Pepper bell Bacterial spot": {
+    "pathogen": "Xanthomonas campestris pv. vesicatoria",
+    "symptoms": [
+      "Water-soaked spots on leaves turning dark brown",
+      "Yellow halos around spots",
+      "Raised, rough scabs on fruits"
+    ],
+    "treatments": [
+      {
+        "name": "Copper hydroxide",
+        "brand_examples": ["Kocide", "Nordox"],
+        "formulation": "77% WP",
+        "dosage": "2 g per liter water",
+        "application": "Spray at weekly intervals",
+        "frequency": "Weekly during wet season",
+        "pre_hvest_interval": "1 day"
+      }
+    ],
+    "organic_alternatives": [
+      {
+        "name": "Bacillus subtilis bio-fungicide",
+        "dosage": "As per label recommendation",
+        "application": "Spray preventively every 7 days"
+      }
+    ],
+    "prevention": [
+      "Use certified disease-free seeds",
+      "Avoid overhead irrigation",
+      "Remove and destroy infected plants",
+      "Rotate crops with non-hosts"
+    ],
+    "safety_tips": [
+      "Wear gloves when mixing copper products",
+      "Avoid excessive copper use to prevent soil toxicity"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "district_centroids",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "district": "Ahmedabad", "lat": 23.0215374, "lon": 72.5800568 }, "geometry": { "type": "Point", "coordinates": [ 72.5800568, 23.0215374 ] } },
+{ "type": "Feature", "properties": { "district": "Vadodara", "lat": 22.2973142, "lon": 73.1942567 }, "geometry": { "type": "Point", "coordinates": [ 73.1942567, 22.2973142 ] } }
+]
+}

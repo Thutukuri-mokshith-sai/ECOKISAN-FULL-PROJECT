@@ -1,0 +1,6 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/Thutukuri-mokshith-sai/Backend
+[submodule "ecokisan-web-frontend"]
+	path = ecokisan-web-frontend
+	url = https://github.com/Thutukuri-mokshith-sai/ECOKISAN_WEBSITE
